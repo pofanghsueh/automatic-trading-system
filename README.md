@@ -148,3 +148,9 @@ ruff check .
 mypy --strict core subsystems examples tests
 pytest -q
 ```
+
+---
+
+### Credits
+
+Idea by [@pofanghsueh](https://github.com/pofanghsueh); code written with [Claude](https://claude.com).
