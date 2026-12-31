@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "quant-execution-kernel"
+name = "automatic-trading-system"
 version = "0.1.0"
 description = "Deterministic multi-strategy execution microkernel, virtual netting ledger and crash-safe OMS."
 readme = "README.md"
